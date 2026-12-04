@@ -58,6 +58,7 @@ const DeliveryCharges = ({
       value = value.replace(/\bIQD\b/g, t('deliveryCharges.currencyIQD'));
       value = value.replace(/\bBHD\b/g, t('deliveryCharges.currencyBHD'));
       value = value.replace(/\bOMR\b/g, t('deliveryCharges.currencyOMR'));
+      value = value.replace(/\bQAR\b/g, t('deliveryCharges.currencyQAR'));
       // Replace "Days"
       value = value.replace(/\bDays\b/g, t('deliveryCharges.days'));
     }
@@ -76,6 +77,7 @@ const DeliveryCharges = ({
         'IQD': t('deliveryCharges.currencyIQD'),
         'BHD': t('deliveryCharges.currencyBHD'),
         'OMR': t('deliveryCharges.currencyOMR'),
+        'QAR': t('deliveryCharges.currencyQAR'),
       };
       return currencyMap[currencyCode] || currencyCode;
     }
